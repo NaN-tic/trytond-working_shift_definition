@@ -37,3 +37,7 @@ msgstr "Definiciones de turnos laborables"
 msgctxt "model:working.shift.definition,name:"
 msgid "Working Shift Definition"
 msgstr "Definición de turno laborable"
+
+msgctxt "model:working.shift.definition,string:"
+msgid "Working Shift Definition"
+msgstr "Definición del turno de trabajo"
