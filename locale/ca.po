@@ -37,3 +37,7 @@ msgstr "Definicions de torns laborables"
 msgctxt "model:working.shift.definition,name:"
 msgid "Working Shift Definition"
 msgstr "Definició de torn laborable"
+
+msgctxt "model:working.shift.definition,string:"
+msgid "Working Shift Definition"
+msgstr "Definició del torn de treball"
